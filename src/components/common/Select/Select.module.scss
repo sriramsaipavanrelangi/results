@@ -1,0 +1,18 @@
+.field {
+  display: grid;
+  gap: 8px;
+}
+
+.label {
+  font-weight: 700;
+}
+
+.select {
+  background: var(--color-surface);
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  color: var(--color-text);
+  min-height: 44px;
+  padding: 10px 12px;
+}
+

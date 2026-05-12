@@ -1,0 +1,35 @@
+.wrapper {
+  display: grid;
+  gap: 24px;
+}
+
+.cards {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.cards span {
+  animation: pulse 1.4s ease-in-out infinite;
+  background: #dbe3ee;
+  border-radius: 8px;
+  height: 180px;
+}
+
+@media (max-width: 768px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 0.55;
+  }
+
+  50% {
+    opacity: 1;
+  }
+}
+

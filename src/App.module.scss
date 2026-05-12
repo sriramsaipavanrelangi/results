@@ -1,0 +1,29 @@
+.app {
+  min-height: 100vh;
+}
+
+.shellHeader {
+  align-items: center;
+  background: var(--color-surface);
+  border-bottom: 1px solid #dbe3ee;
+  display: flex;
+  justify-content: space-between;
+  min-height: 72px;
+  padding: 12px 24px;
+}
+
+.brand {
+  color: var(--color-text);
+  font-size: 1.25rem;
+  font-weight: 900;
+  text-decoration: none;
+}
+
+.loading {
+  padding: 24px;
+}
+
+:global(.dark) .shellHeader {
+  border-color: #374151;
+}
+

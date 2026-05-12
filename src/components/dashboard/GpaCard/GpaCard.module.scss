@@ -1,0 +1,75 @@
+.card {
+  background: var(--color-surface);
+  border: 1px solid #dbe3ee;
+  border-radius: 8px;
+  color: var(--color-text);
+  min-height: 180px;
+  padding: 24px;
+}
+
+.label {
+  color: var(--color-text-muted);
+  font-size: 1rem;
+  font-weight: 800;
+  line-height: 1.5;
+  margin: 0 0 16px;
+}
+
+.value {
+  font-size: 2.4rem;
+  font-weight: 900;
+  line-height: 1.2;
+  margin: 0 0 16px;
+}
+
+.value span {
+  color: var(--color-text-muted);
+  font-size: 1rem;
+  margin-left: 4px;
+}
+
+.good {
+  color: #047857;
+}
+
+.warn {
+  color: #b45309;
+}
+
+.bad {
+  color: #dc2626;
+}
+
+.neutral {
+  color: var(--color-text-muted);
+}
+
+.pending {
+  color: var(--color-text-muted);
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+
+.track {
+  background: #dbe3ee;
+  border-radius: 999px;
+  height: 10px;
+  overflow: hidden;
+}
+
+.bar {
+  background: #2563eb;
+  display: block;
+  height: 100%;
+}
+
+.helper {
+  color: var(--color-text-muted);
+  font-size: 0.875rem;
+  margin: 10px 0 0;
+}
+
+:global(.dark) .card {
+  border-color: #374151;
+}
+

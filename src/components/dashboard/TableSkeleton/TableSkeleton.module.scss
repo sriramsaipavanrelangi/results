@@ -1,0 +1,31 @@
+.skeleton {
+  border: 1px solid #dbe3ee;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.row {
+  animation: pulse 1.4s ease-in-out infinite;
+  display: grid;
+  gap: 16px;
+  grid-template-columns: 120px 1fr 80px;
+  padding: 16px;
+}
+
+.row span {
+  background: #dbe3ee;
+  border-radius: 999px;
+  height: 14px;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 0.55;
+  }
+
+  50% {
+    opacity: 1;
+  }
+}
+
